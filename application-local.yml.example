@@ -1,0 +1,6 @@
+# Copy this file to "application-local.yml" in the project root (next to pom.xml)
+# and put your own MySQL credentials in it. application-local.yml is git-ignored.
+spring:
+  datasource:
+    username: root
+    password: your_mysql_password_here
