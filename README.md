@@ -16,68 +16,15 @@ responsive frontend served directly through Spring Boot.
 
 ## Features
 
-### My Day
-- Date-based personal dashboard for daily planning.
-- View planned, completed, and pending tasks.
-- Track scheduled habits and daily progress.
-- View daily income, expenses, and events.
-- Add mood, highlights, notes, and daily reflections.
-- Navigate dates using previous, next, date picker, and Today.
-
-### Task Management
-- Create, edit, delete, complete, and reschedule tasks.
-- Manage task dates, priorities, statuses, and categories.
-- Filter and search tasks.
-- Today, Upcoming, Overdue, and All views.
-- Task statistics and progress tracking.
-
-### Habit Tracking
-- Create daily habits or schedule selected weekdays.
-- Set optional measurable targets.
-- Daily checklists, weekly grids, and monthly calendars.
-- Completion percentages and habit history.
-- Current and longest streak tracking.
-- Rest days are excluded from missed-day calculations.
-
-### Expenses & Income
-- Manage income and expense transactions.
-- Daily and monthly transaction views.
-- Category and type-based filtering.
-- Search transactions.
-- Monthly income, expenses, and remaining balance.
-- Top spending category.
-- Default currency: Indian Rupee (INR).
-
-### Budget & Savings
-- Monthly and category-wise budgets.
-- Budget usage indicators at 75%, 100%, and beyond.
-- Copy the previous month's budget.
-- Create savings goals and update saved amounts.
-
-### Goals & Calendar
-- Create goals with milestones.
-- Track progress through completed milestones.
-- Monthly and weekly calendar views.
-- View events, planned tasks, goal deadlines, and bills.
-- Open a daily diary by selecting a calendar date.
-
-### Notes & Journal
-- Create, edit, delete, and search notes.
-- Organize notes using categories.
-- Maintain one journal entry per date.
-- Daily journal entries are shared with My Day.
-
-### Analytics
-- Monthly productivity insights.
-- Habit completion analytics.
-- Financial summaries based on stored records.
-
-### Authentication & Settings
-- User registration, login, and logout.
-- BCrypt password hashing and session-based authentication.
-- Profile management and password changes.
-- Light and dark themes.
-- Currency preferences and account deletion.
+- **My Day:** Date-based dashboard for tasks, habits, finances, events, mood, notes, and daily reflections.
+- **Task Management:** Create, update, delete, reschedule, prioritize, filter, and track tasks with status and progress views.
+- **Habit Tracking:** Schedule habits, set measurable targets, monitor completion, and track daily progress and streaks.
+- **Expenses & Income:** Manage transactions with category-based filtering, daily and monthly summaries, and spending insights.
+- **Budget & Savings:** Set monthly and category-wise budgets, monitor spending limits, and track savings goals.
+- **Goals & Calendar:** Manage goals, milestones, events, deadlines, and weekly/monthly schedules in an integrated calendar.
+- **Notes & Journal:** Create and organize searchable notes and maintain date-wise personal journal entries.
+- **Analytics:** Visualize productivity trends, habit completion, and monthly financial insights.
+- **Authentication & Settings:** Secure registration and login with BCrypt password hashing, session-based authentication, profile management, theme preferences, and account deletion.
 
 ---
 
