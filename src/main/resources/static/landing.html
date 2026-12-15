@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LifeGrid — your cozy corner for every day</title>
+    <meta name="description" content="LifeGrid is a warm, personal space for your daily diary, tasks, habits, goals, notes and money — all in one cozy place.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        try { var t = localStorage.getItem('lifegrid.theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="/landing/landing.css">
+</head>
+<body class="lg-body">
+
+<header class="lg-nav" id="lgNav">
+    <div class="lg-wrap lg-nav-in">
+        <a class="lg-brand" href="/" aria-label="LifeGrid home">
+            <svg class="lg-logo" viewBox="0 0 40 40" aria-hidden="true">
+                <rect x="2" y="2" width="17" height="17" rx="5" fill="#B9A3E3"/><rect x="21" y="2" width="17" height="17" rx="5" fill="#F5B7C6"/>
+                <rect x="2" y="21" width="17" height="17" rx="5" fill="#F6C9A5"/><rect x="21" y="21" width="17" height="17" rx="5" fill="#A9CBA6"/>
+                <path d="M26 30l3.2 3.2L35 27" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="lg-word">Life<b>Grid</b></span>
+        </a>
+        <nav class="lg-links" id="lgLinks" aria-label="Sections">
+            <a href="#organize">Everyday</a>
+            <a href="#routines">Routines</a>
+            <a href="#progress">Progress</a>
+            <a href="#space">Your space</a>
+            <a href="#resources">Money</a>
+        </nav>
+        <div class="lg-nav-cta">
+            <a class="lg-btn lg-btn-ghost" href="/login.html">Sign in</a>
+            <a class="lg-btn lg-btn-main" href="/login.html">Get started</a>
+        </div>
+        <button class="lg-burger" id="lgBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="lgLinks"><span></span><span></span><span></span></button>
+    </div>
+</header>
+
+<main>
+    <!-- A. Hero -->
+    <section class="lg-hero">
+        <span class="lg-blob lg-blob-a" aria-hidden="true"></span>
+        <span class="lg-blob lg-blob-b" aria-hidden="true"></span>
+        <div class="lg-wrap lg-hero-in">
+            <div class="lg-hero-copy lg-reveal">
+                <p class="lg-hand">hello, you ✿</p>
+                <h1>Your cozy corner for <span class="lg-hl">every day</span>.</h1>
+                <p class="lg-lead">LifeGrid is a warm, personal space where your diary, plans, habits, goals and spending sit side by side — so each day feels a little lighter and a lot more yours.</p>
+                <div class="lg-cta-row">
+                    <a class="lg-btn lg-btn-main lg-btn-lg" href="/login.html">Get started</a>
+                    <a class="lg-btn lg-btn-soft lg-btn-lg" href="#organize">Explore LifeGrid</a>
+                </div>
+                <p class="lg-fine">Already have an account? <a href="/login.html">Sign in</a></p>
+            </div>
+
+            <div class="lg-hero-art lg-reveal" aria-hidden="true">
+                <div class="lg-planner lg-taped">
+                    <div class="lg-planner-head">
+                        <div><span class="lg-hand lg-small-hand">today</span><h3>Saturday, my way</h3></div>
+                        <div class="lg-ring"><span>3/4</span></div>
+                    </div>
+                    <ul class="lg-mini-tasks">
+                        <li class="done"><i></i>Morning pages</li>
+                        <li class="done"><i></i>Water the plants</li>
+                        <li class="done"><i></i>Call grandma</li>
+                        <li><i></i>Plan next week</li>
+                    </ul>
+                    <div class="lg-chips">
+                        <span class="lg-chip lg-c-sage">🧘 Stretch · 6 days</span>
+                        <span class="lg-chip lg-c-pink">📖 Read · 12 days</span>
+                    </div>
+                    <div class="lg-moods"><span>😊</span><span class="on">🥰</span><span>😌</span><span>😴</span></div>
+                </div>
+                <div class="lg-sticker lg-s1">💰<small>Money today</small></div>
+                <div class="lg-sticker lg-s2">📅<small>Plans</small></div>
+                <div class="lg-sticker lg-s3">🌱</div>
+                <div class="lg-sticker lg-s4">⭐</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B. Organize your everyday life -->
+    <section class="lg-section" id="organize">
+        <div class="lg-wrap">
+            <div class="lg-head lg-reveal">
+                <p class="lg-hand">one page per day</p>
+                <h2>Organize your everyday life</h2>
+                <p>Open a page for any date and see everything that matters — what you plan to do, what's coming up and how the day felt.</p>
+            </div>
+            <div class="lg-grid3">
+                <article class="lg-card lg-tint-lav lg-reveal"><div class="lg-ico">📓</div><h3>A page for every day</h3><p>A friendly “My Day” view gathers your tasks, habits, events, spending and journal in one calm place.</p></article>
+                <article class="lg-card lg-tint-peach lg-reveal"><div class="lg-ico">🌙</div><h3>Plan tomorrow tonight</h3><p>Jot a task onto any future date and it'll be waiting for you on that day — no copying, no clutter.</p></article>
+                <article class="lg-card lg-tint-pink lg-reveal"><div class="lg-ico">📅</div><h3>Everything on one calendar</h3><p>Events, tasks and plans live together, so you can see the shape of your week or month at a glance.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <!-- C. Build better routines -->
+    <section class="lg-section lg-alt" id="routines">
+        <div class="lg-wrap lg-split">
+            <div class="lg-head lg-left lg-reveal">
+                <p class="lg-hand">small steps, kindly</p>
+                <h2>Build better routines</h2>
+                <p>Sort tasks by priority and category, and grow habits at your own pace. Choose the days that suit you — rest days are part of the plan, never a failure.</p>
+                <ul class="lg-ticks">
+                    <li>Prioritise tasks and tidy them into categories</li>
+                    <li>Daily habits or only your chosen weekdays</li>
+                    <li>Watch your streaks grow, with rest days respected</li>
+                </ul>
+            </div>
+            <div class="lg-card lg-habits lg-reveal" aria-hidden="true">
+                <h3>This week</h3>
+                <div class="lg-hrow"><span>🧘 Stretch</span><div class="lg-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="rest"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+                <div class="lg-hrow"><span>📖 Read 20 min</span><div class="lg-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="rest"></i><i class="rest"></i></div></div>
+                <div class="lg-hrow"><span>💧 Water</span><div class="lg-dots"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+                <p class="lg-note"><i class="on"></i> done &nbsp; <i class="rest"></i> rest day</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- D. Make progress visible -->
+    <section class="lg-section" id="progress">
+        <div class="lg-wrap lg-split lg-flip">
+            <div class="lg-card lg-goals lg-reveal" aria-hidden="true">
+                <h3>Goals</h3>
+                <div class="lg-goal"><div class="lg-goal-top"><span>✈️ Plan a trip</span><b>60%</b></div><div class="lg-bar"><span style="width:60%"></span></div></div>
+                <div class="lg-goal"><div class="lg-goal-top"><span>📚 Finish 12 books</span><b>35%</b></div><div class="lg-bar lg-bar-pink"><span style="width:35%"></span></div></div>
+                <div class="lg-goal"><div class="lg-goal-top"><span>🏃 Run a 5K</span><b>85%</b></div><div class="lg-bar lg-bar-sage"><span style="width:85%"></span></div></div>
+            </div>
+            <div class="lg-head lg-left lg-reveal">
+                <p class="lg-hand">see how far you've come</p>
+                <h2>Make progress visible</h2>
+                <p>Break big dreams into milestones and tick them off one by one. Gentle monthly insights show your habits, tasks and spending over time — so you can celebrate the wins.</p>
+                <ul class="lg-ticks">
+                    <li>Goals with milestones and progress bars</li>
+                    <li>Friendly monthly charts and summaries</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- E. Your personal space -->
+    <section class="lg-section lg-alt" id="space">
+        <div class="lg-wrap">
+            <div class="lg-head lg-reveal">
+                <p class="lg-hand">dear diary…</p>
+                <h2>Your personal space</h2>
+                <p>Write freely. Keep notes, jot down ideas and end each day with a little reflection and a mood to remember it by.</p>
+            </div>
+            <div class="lg-grid2">
+                <article class="lg-note-card lg-taped lg-reveal">
+                    <span class="lg-hand">today's journal</span>
+                    <p>“Slow morning, good coffee, and finally finished that chapter. Feeling grateful for small things.”</p>
+                    <div class="lg-moods"><span>😊</span><span class="on">🥰</span><span>😌</span><span>😴</span></div>
+                </article>
+                <article class="lg-card lg-tint-yellow lg-reveal">
+                    <div class="lg-ico">🗒️</div>
+                    <h3>Notes, close at hand</h3>
+                    <p>Recipes, reading lists, random thoughts — pin the ones you love and find the rest whenever you need them.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- F. Stay mindful of your resources -->
+    <section class="lg-section" id="resources">
+        <div class="lg-wrap lg-split">
+            <div class="lg-head lg-left lg-reveal">
+                <p class="lg-hand">money, but make it gentle</p>
+                <h2>Stay mindful of your resources</h2>
+                <p>Log what comes in and what goes out, set monthly budgets and save toward the things you're excited about. Soft nudges let you know when you're close to a limit.</p>
+                <ul class="lg-ticks">
+                    <li>Track expenses and income in seconds</li>
+                    <li>Monthly budgets with friendly alerts</li>
+                    <li>Savings goals that fill up as you save</li>
+                </ul>
+            </div>
+            <div class="lg-card lg-money lg-reveal" aria-hidden="true">
+                <h3>This month</h3>
+                <div class="lg-money-row"><span>Groceries</span><div class="lg-bar lg-bar-peach"><span style="width:55%"></span></div></div>
+                <div class="lg-money-row"><span>Fun</span><div class="lg-bar lg-bar-pink"><span style="width:80%"></span></div></div>
+                <div class="lg-money-row"><span>Savings</span><div class="lg-bar lg-bar-sage"><span style="width:40%"></span></div></div>
+                <div class="lg-toast">🌼 You're nearing your “Fun” budget</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- G. Your life, at a glance -->
+    <section class="lg-section lg-alt" id="glance">
+        <div class="lg-wrap">
+            <div class="lg-head lg-reveal">
+                <p class="lg-hand">all in one place</p>
+                <h2>Your life, at a glance</h2>
+                <p>Everything you care about gathers around today, so there's just one cozy place to open each morning.</p>
+            </div>
+            <div class="lg-hub lg-reveal" aria-hidden="true">
+                <div class="lg-hub-core">📖<b>My Day</b></div>
+                <span class="lg-pill lg-p1">✅ Tasks</span>
+                <span class="lg-pill lg-p2">🔁 Habits</span>
+                <span class="lg-pill lg-p3">🎯 Goals</span>
+                <span class="lg-pill lg-p4">📅 Calendar</span>
+                <span class="lg-pill lg-p5">💰 Money</span>
+                <span class="lg-pill lg-p6">📝 Notes</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- H. Final CTA -->
+    <section class="lg-section">
+        <div class="lg-wrap">
+            <div class="lg-final lg-taped lg-reveal">
+                <p class="lg-hand">ready when you are</p>
+                <h2>Make a little room for yourself.</h2>
+                <p>Create your LifeGrid in a minute and start your first page today.</p>
+                <div class="lg-cta-row lg-center">
+                    <a class="lg-btn lg-btn-main lg-btn-lg" href="/login.html">Get started</a>
+                    <a class="lg-btn lg-btn-soft lg-btn-lg" href="/login.html">Sign in</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="lg-foot">
+    <div class="lg-wrap lg-foot-in">
+        <span class="lg-word">Life<b>Grid</b></span>
+        <span class="lg-fine">Made with care for your everyday. © <span id="lgYear">2026</span> LifeGrid</span>
+    </div>
+</footer>
+
+<script src="/landing/landing.js" defer></script>
+</body>
+</html>
