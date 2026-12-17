@@ -101,7 +101,7 @@ class TaskServiceTest {
         assertThatThrownBy(() -> service.get(99L, 5L)).isInstanceOf(ResourceNotFoundException.class);
         assertThatThrownBy(() -> service.delete(99L, 5L)).isInstanceOf(ResourceNotFoundException.class);
         assertThatThrownBy(() -> service.changeStatus(99L, 5L, TaskStatus.COMPLETED)).isInstanceOf(ResourceNotFoundException.class);
-        verify(tasks, never()).delete(any());
+        verify(tasks, never()).delete(any(Task.class));
     }
 
     @Test
